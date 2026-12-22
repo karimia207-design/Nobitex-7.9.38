@@ -92,7 +92,7 @@ public class MarketMonitorService extends Service {
     }
     // One service-owned ring for both renderers. Never store account or quote data.
     private static final java.util.ArrayDeque<JSONObject> journal38 = new java.util.ArrayDeque<>();
-    static String history38() {
+    public static String history38() {
         synchronized(journal38) { return new org.json.JSONArray(journal38).toString(); }
     }
     private long lastSample38;
